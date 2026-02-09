@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Generic unmount + close LUKS helper
+# Usage: umount-sec [MOUNT_POINT] [MAPPER_NAME]
+MOUNT_POINT="${1:-$HOME/sec}"
+MAPPER_NAME="${2:-sec}"
+
+sudo umount "$MOUNT_POINT"
+sudo cryptsetup close "$MAPPER_NAME"

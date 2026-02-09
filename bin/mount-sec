@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Generic LUKS open + mount helper
+# Usage: mount-sec [DEVICE] [MAPPER_NAME] [MOUNT_POINT]
+DEVICE="${1:-/dev/nvme0n1p4}"
+MAPPER_NAME="${2:-sec}"
+MOUNT_POINT="${3:-$HOME/sec}"
+
+sudo cryptsetup open "$DEVICE" "$MAPPER_NAME"
+sudo mount "/dev/mapper/$MAPPER_NAME" "$MOUNT_POINT"

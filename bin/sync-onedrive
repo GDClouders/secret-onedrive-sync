@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Manual OneDrive sync wrapper
+CONF_DIR="${1:-$HOME/.config/onedrive}"
+exec onedrive --confdir="$CONF_DIR" --synchronize

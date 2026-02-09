@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Monitor mode wrapper for OneDrive
+# This script uses a fixed nosync path ($HOME/.nosync) by design.
+CONF_DIR="${1:-$HOME/.config/onedrive}"
+NOSYNC_FILE="$HOME/.nosync"
+
+if [ -e "$NOSYNC_FILE" ]; then
+  echo ".nosync present — pausing monitor"
+  sleep 300
+  exit 127
+else
+  exec onedrive --confdir="$CONF_DIR" -m
+fi

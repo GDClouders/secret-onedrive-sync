@@ -1,0 +1,13 @@
+```plaintext
+# sync_list OneDrive Client
+# each line is a relative path inside sync folder -s ync_dir.
+# empty line and starting with # are ignored
+
+Documents/
+Pictures/
+Projects/important/
+
+# to sync all folders:
+# *
+
+```

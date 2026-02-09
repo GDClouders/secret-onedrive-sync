@@ -1,0 +1,24 @@
+```plaintext
+# OneDrive Client for Linux - example config
+# Copy this file to ~/.config/onedrive/config and edit values as needed.
+# All values must be enclosed in quotes when uncommented.
+
+# Local directory to sync with OneDrive.
+sync_dir = "~/OneDrive"
+
+# Ensure the client checks whether the configured mount is available before starting.
+check_nomount = "true"
+
+# Prevent automatic download when a .nosync file is present locally.
+check_nosync = "true"
+
+# Recommended defaults (uncomment to change):
+#sync_dir_permissions = "700"
+#sync_file_permissions = "600"
+#monitor_interval = "300"
+#threads = "8"
+
+# For the full list of options see the original client docs:
+# https://github.com/abraunegg/onedrive/blob/master/docs/application-config-options.md
+
+```

@@ -1,0 +1,14 @@
+[Unit]
+Description=OneDrive Client for Linux (user)
+Documentation=https://github.com/abraunegg/onedrive
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/sync-onedrive-monitor %h/.config/onedrive
+Restart=on-failure
+StandardOutput=journal
+
+[Install]
+WantedBy=default.target
